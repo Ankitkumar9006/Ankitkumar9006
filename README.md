@@ -79,6 +79,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Thunder Client](https://img.shields.io/badge/Thunder_Client-5C2D91?style=for-the-badge&logo=thunderbird&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
@@ -92,7 +93,7 @@
 - Secure auth using JWT and Google OAuth 2.0
 - Gemini AI for code explanation and debugging help
 - Real-time messaging with Socket.IO; Redis caching and rate limiting
-- 🔗 [Repository](https://github.com/Ankitkumar9006?tab=repositories)
+- 🔗 [Repository](https://github.com/Ankitkumar9006/CodeVerse)
 
 ### ☁️ Storium: Cloud File Storage & Sharing
 `TypeScript` `React` `Better Auth` `MongoDB` `Pinata (IPFS)` `Google OAuth` `Paddle`
@@ -101,12 +102,19 @@
 - Subscription-based premium plans using Paddle
 - 🔗 [Repository](https://github.com/Ankitkumar9006/Storium)
 
-### 📄 PDF RAG AI Assistant
-`Node.js` `LangChain` `Gemini AI` `Pinecone`
-- RAG-based PDF Q&A system with semantic document retrieval
-- Text extraction, recursive chunking and Gemini embeddings stored in Pinecone
-- Retrieves relevant chunks and passes them as context for grounded answers
-- 🔗 [Repository](https://github.com/Ankitkumar9006?tab=repositories)
+### 🎤 AI Interview
+`LangChain` `LangGraph` `Microservices` `Docker` `AWS`
+- AI-powered interview platform built with LangChain and LangGraph agent workflows
+- Microservices architecture, containerized with Docker
+- 🚧 AWS deployment in progress
+- 🔗 [Repository](https://github.com/Ankitkumar9006/AI_interview)
+
+### 🧠 CortexAI
+`LangChain` `LangGraph` `RAG` `Vector DB` `LLM` `Microservices` `Docker` `AWS`
+- RAG-based AI assistant: LLM answers grounded in documents retrieved from a vector database
+- LangGraph agent workflows with a microservices architecture
+- Containerized with Docker and deployed on AWS (CloudFront)
+- 🌐 [Live Demo](https://d224zr1u17i984.cloudfront.net/) | 🔗 [Repository](https://github.com/Ankitkumar9006/CortexAi)
 
 ---
 
